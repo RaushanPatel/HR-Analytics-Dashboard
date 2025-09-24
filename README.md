@@ -84,7 +84,7 @@ To deliver a visual and interactive tool that:
 ---
 
 ## 🖼 Screenshots / Demo
-![Dashboard Preview](./hr-analytics-dashboard-preview.png)
+![Dashboard Preview](https://github.com/RaushanPatel/HR-Analytics-Dashboard/blob/main/HR%20Analytics%20Screenshot.png)
 
 ---
 
